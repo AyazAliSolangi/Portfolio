@@ -1,0 +1,48 @@
+{
+  "compilerOptions": {
+    // ✅ Modern JS target for better performance
+    "target": "ES2020",
+
+    // ✅ Class field behavior aligned with the latest JS spec
+    "useDefineForClassFields": true,
+
+    // ✅ Browser and iterable support
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+
+    // ✅ Modern module system for Vite
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+
+    // ✅ Allow .ts extension imports
+    "allowImportingTsExtensions": true,
+    "isolatedModules": true,
+
+    // ✅ Optimize for projects using Vite + React
+    "jsx": "react-jsx",
+    "noEmit": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+
+    // ✅ Strict linting and error prevention
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+
+    // ✅ Compatibility with Node.js modules
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+
+    // ✅ Add support for Node core modules like `path`
+    "types": ["node"],
+
+    // ✅ Support for custom types folder
+    "typeRoots": ["node_modules/@types", "types"]
+  },
+
+  // ✅ Include your app source and types
+  "include": ["src", "types/**/*"],
+
+  // ✅ Exclude unnecessary or output folders
+  "exclude": ["node_modules", "dist", "build"]
+}

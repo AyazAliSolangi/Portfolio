@@ -1,0 +1,9 @@
+{
+  "files": [],
+  "references": [{ "path": "./tsconfig.app.json" }, { "path": "./tsconfig.node.json" }],
+  "compilerOptions": {
+    "typeRoots": ["node_modules/@types", "types"], // Add custom types folder
+    "esModuleInterop": true, // Ensure interop for libraries
+    "allowSyntheticDefaultImports": true // Allow default imports from CommonJS
+  }
+}

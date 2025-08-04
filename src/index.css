@@ -1,0 +1,82 @@
+/* ─────────────────────────────────────────────────────────────────────────────
+ 📦 Tailwind Base Imports
+───────────────────────────────────────────────────────────────────────────── */
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* ─────────────────────────────────────────────────────────────────────────────
+ 🌗 Theme Variables for Light & Dark Modes
+───────────────────────────────────────────────────────────────────────────── */
+@layer base {
+  :root {
+    --background: 0 0% 100%;        /* Light mode background (white) */
+    --foreground: 240 10% 3.9%;     /* Light mode text (dark gray) */
+    --brand: 262 80% 60%;           /* Primary brand color (purple-ish) */
+  }
+
+  .dark {
+    --background: 240 10% 3.9%;     /* Dark mode background */
+    --foreground: 0 0% 98%;         /* Dark mode text */
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+ 🧱 Global Base Styles
+───────────────────────────────────────────────────────────────────────────── */
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-feature-settings: 'rlig' 1, 'calt' 1;
+    transition: background-color 0.3s, color 0.3s;
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+ 🖱️ Custom Scrollbar Styles
+───────────────────────────────────────────────────────────────────────────── */
+@layer components {
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background-color: hsl(var(--brand) / 0.5);
+    border-radius: 9999px;
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+ ✨ Custom Utility Components
+───────────────────────────────────────────────────────────────────────────── */
+@layer components {
+  .neon-border {
+    border: 1px solid hsl(var(--brand) / 0.5);
+    box-shadow:
+      0 0 10px hsl(var(--brand)),
+      inset 0 0 10px hsl(var(--brand));
+  }
+
+  .neon-text {
+    color: hsl(var(--brand));
+    text-shadow: 0 0 10px hsl(var(--brand));
+  }
+
+  .glass {
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.9); /* Light mode */
+  }
+
+  .dark .glass {
+    background: rgba(31, 41, 55, 0.9); /* Dark mode */
+  }
+}
