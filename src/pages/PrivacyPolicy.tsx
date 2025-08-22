@@ -34,7 +34,7 @@ const PrivacyPolicy: React.FC = () => {
               Introduction
             </h2>
             <p className="text-gray-700 dark:text-gray-300">
-              Welcome to Noorullah Junejo’s portfolio! As an AI and Data Science expert, I
+              Welcome to Ayaz Ali ,’s portfolio! As an AI and Data Science expert, I
               prioritize your privacy and data security. This Privacy Policy explains how I collect,
               use, and protect your information—whether you’re browsing my site, submitting a
               contact form, or collaborating on innovative projects. It aligns with global standards
@@ -140,7 +140,7 @@ const PrivacyPolicy: React.FC = () => {
             </h2>
             <ul className="list-disc pl-5 text-gray-700 dark:text-gray-300">
               <li>
-                Access, correct, or delete your data email at <b>noorullah.data@gmail.com</b>.
+                Access, correct, or delete your data email at <b>ayazsolangi697@gmail.com</b>.
               </li>
               <li>Opt out of cookies/analytics via the prompt or browser settings.</li>
             </ul>
@@ -161,7 +161,7 @@ const PrivacyPolicy: React.FC = () => {
               8. Contact
             </h2>
             <p className="text-gray-700 dark:text-gray-300">
-              Questions? Reach me at <b>noorullah.data@gmail.com</b>.
+              Questions? Reach me at <b>ayazsolangi697@gmail.com</b>.
             </p>
           </motion.section>
         </motion.div>
@@ -172,9 +172,9 @@ const PrivacyPolicy: React.FC = () => {
         {JSON.stringify({
           '@context': 'https://schema.org',
           '@type': 'WebPage',
-          name: 'Privacy Policy - Noorullah Junejo',
+          name: 'Privacy Policy - Ayaz Ali ,',
           description:
-            'Learn how Noorullah Junejo protects your privacy and secures collaboration data in this AI and Data Science portfolio.',
+            'Learn how Ayaz Ali , protects your privacy and secures collaboration data in this AI and Data Science portfolio.',
           url: 'https://yourdomain.com/privacy-policy',
         })}
       </script>

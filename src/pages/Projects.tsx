@@ -33,7 +33,7 @@ const projectsData: Project[] = [
     description:
       'A T5-based model optimized with ROUGE scores for efficient and accurate text summarization.',
     category: 'NLP',
-    link: 'https://github.com/noorullah-data/nlp-text-summarization',
+    link: 'https://github.com',
     thumbnail: 'https://placehold.co/300x200/9333ea/ffffff?text=Text+Summarization',
     tags: ['Hugging Face', 'NLP', 'Python'],
     featured: true,
@@ -43,7 +43,7 @@ const projectsData: Project[] = [
     description:
       'A machine learning model employing anomaly detection to identify fraudulent transactions in real-time.',
     category: 'Machine Learning',
-    link: 'https://github.com/noorullah-data/fraud-detection',
+    link: 'https://github.com',
     thumbnail: 'https://placehold.co/300x200/9333ea/ffffff?text=Fraud+Detection',
     tags: ['Scikit-Learn', 'Anomaly Detection', 'Finance'],
     featured: true,
@@ -53,7 +53,7 @@ const projectsData: Project[] = [
     description:
       'A U-Net-based deep learning model for precise medical image segmentation and disease detection.',
     category: 'Deep Learning',
-    link: 'https://github.com/noorullah-data/medical-image-segmentation',
+    link: 'https://github.com',
     thumbnail: 'https://placehold.co/300x200/9333ea/ffffff?text=Image+Segmentation',
     tags: ['PyTorch', 'Medical Imaging', 'Deep Learning'],
     featured: false,
@@ -63,7 +63,7 @@ const projectsData: Project[] = [
     description:
       'An interactive Tableau dashboard for real-time real estate price estimation and market analysis.',
     category: 'Data Visualization',
-    link: 'https://public.tableau.com/app/profile/noorullah.junejo',
+    link: 'https://public.tableau.com/app/profile/Ayaz Ali.,',
     thumbnail: 'https://placehold.co/300x200/9333ea/ffffff?text=Price+Prediction',
     tags: ['Tableau', 'Data Visualization', 'Real Estate'],
     featured: false,
@@ -73,7 +73,7 @@ const projectsData: Project[] = [
     description:
       'Association rule mining to enhance sales forecasting and product recommendation systems.',
     category: 'Data Analytics',
-    link: 'https://github.com/noorullah-data/market-basket-analysis',
+    link: 'https://github.com',
     thumbnail: 'https://placehold.co/300x200/9333ea/ffffff?text=Market+Basket',
     tags: ['Python', 'Apriori Algorithm', 'Retail'],
     featured: false,
@@ -83,7 +83,7 @@ const projectsData: Project[] = [
     description:
       'An AI-powered chatbot designed for real-time customer engagement and sales support.',
     category: 'AI Applications',
-    link: 'https://github.com/noorullah-data/sales-chatbot',
+    link: 'https://github.com',
     thumbnail: 'https://placehold.co/300x200/9333ea/ffffff?text=Chatbot',
     tags: ['Rasa', 'NLP', 'Customer Service'],
     featured: false,
@@ -254,7 +254,7 @@ const Projects: React.FC = () => {
               <Mail className="ml-2 h-5 w-5" aria-label="Mail icon" />
             </Link>
             <a
-              href="https://github.com/noorullah-data"
+              href="https://github.com"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center px-6 py-3 bg-gradient-to-r from-pink-500 to-purple-500 text-white rounded-full hover:from-pink-600 hover:to-purple-600 transition-colors text-lg font-semibold shadow-lg hover:shadow-xl"

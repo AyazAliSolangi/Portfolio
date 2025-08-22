@@ -34,7 +34,7 @@ const Disclaimer: React.FC = () => {
               General Information
             </h2>
             <p className="text-gray-700 dark:text-gray-200 leading-relaxed">
-              The content on this portfolio website, owned and operated by Noorullah Junejo, is for
+              The content on this portfolio website, owned and operated by Ayaz Ali ,, is for
               general informational purposes only. While I strive to provide accurate and up-to-date
               information, I make no warranties or representations about the completeness, accuracy,
               reliability, or availability of the content, including but not limited to project
@@ -71,7 +71,7 @@ const Disclaimer: React.FC = () => {
               Limitation of Liability
             </h2>
             <p className="text-gray-700 dark:text-gray-200 leading-relaxed">
-              Noorullah Junejo shall not be liable for any direct, indirect, incidental,
+              Ayaz Ali , shall not be liable for any direct, indirect, incidental,
               consequential, or punitive damages arising from your use of this website or reliance
               on its content. This includes, but is not limited to, errors, omissions, or any loss
               or damage incurred as a result of using the information provided.
@@ -96,10 +96,10 @@ const Disclaimer: React.FC = () => {
             <p className="text-gray-700 dark:text-gray-200 leading-relaxed">
               If you have any questions about this disclaimer, please contact me at{' '}
               <a
-                href="mailto:noorullah.data@gmail.com"
+                href="mailto:ayazsolangi697@gmail.com"
                 className="text-purple-600 dark:text-purple-400 hover:underline"
               >
-                noorullah.data@gmail.com
+                ayazsolangi697@gmail.com
               </a>
               .
             </p>
@@ -112,9 +112,9 @@ const Disclaimer: React.FC = () => {
         {JSON.stringify({
           '@context': 'https://schema.org',
           '@type': 'WebPage',
-          name: 'Disclaimer - Noorullah Junejo',
+          name: 'Disclaimer - Ayaz Ali ,',
           description:
-            'Read the disclaimer for Noorullah Junejo’s AI and Data Science portfolio, covering content usage and liability.',
+            'Read the disclaimer for Ayaz Ali ,’s AI and Data Science portfolio, covering content usage and liability.',
           url: 'https://yourdomain.com/disclaimer',
         })}
       </script>

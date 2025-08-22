@@ -14,16 +14,12 @@ import {
   Calendar,
   Brain,
   Database,
-  Stethoscope,
-  BarChart,
-  Globe,
   Wrench,
   Lightbulb,
   Check,
   Award,
   Clock,
   Users,
-  ChevronLeft,
   ChevronRight,
 } from 'lucide-react';
 // Import local placeholder image
@@ -120,7 +116,7 @@ const testimonialsData: Testimonial[] = [
     position: 'Marketing Analyst',
     organization: 'TipTop Consulting',
     quote:
-      'Noorullah delivered exceptional Power BI dashboards that transformed our campaign reporting. His visualizations provided clear, actionable insights, streamlining our analytics process.',
+      'Ayaz Ali delivered exceptional Power BI dashboards that transformed our campaign reporting. His visualizations provided clear, actionable insights, streamlining our analytics process.',
     image: 'https://ui-avatars.com/api/?name=Thomas+P&size=80',
     rating: 5,
     country: 'United Kingdom',
@@ -131,7 +127,7 @@ const testimonialsData: Testimonial[] = [
     position: 'Data Scientist',
     organization: 'Unique Insights LLC',
     quote:
-      'Noorullah created an interactive Power BI dashboard with remarkable speed and professionalism. His ability to incorporate feedback made the project a complete success.',
+      'Ayaz Ali created an interactive Power BI dashboard with remarkable speed and professionalism. His ability to incorporate feedback made the project a complete success.',
     image: 'https://ui-avatars.com/api/?name=Kawal+W&size=80',
     rating: 5,
     country: 'United States',
@@ -142,7 +138,7 @@ const testimonialsData: Testimonial[] = [
     position: 'Business Intelligence Manager',
     organization: 'Arcleum Solutions',
     quote:
-      'Noorullah’s data dashboard was both visually stunning and highly functional. Delivered in just two days, it significantly enhanced our decision-making capabilities.',
+      'Ayaz Ali’s data dashboard was both visually stunning and highly functional. Delivered in just two days, it significantly enhanced our decision-making capabilities.',
     image: 'https://ui-avatars.com/api/?name=Arif+C&size=80',
     rating: 5,
     country: 'United States',
@@ -153,7 +149,7 @@ const testimonialsData: Testimonial[] = [
     position: 'Data Analyst',
     organization: 'DataSync Enterprises',
     quote:
-      'Noorullah’s expertise in data visualization is unparalleled. His interactive dashboard, delivered in 24 hours, provided clear insights that transformed our reporting process.',
+      'Ayaz Ali’s expertise in data visualization is unparalleled. His interactive dashboard, delivered in 24 hours, provided clear insights that transformed our reporting process.',
     image: 'https://ui-avatars.com/api/?name=Hassan+K&size=80',
     rating: 5,
     country: 'Pakistan',
@@ -164,7 +160,7 @@ const testimonialsData: Testimonial[] = [
     position: 'Project Lead',
     organization: 'TechTrend Innovations',
     quote:
-      'Noorullah’s data dashboards were visually gorgeous and highly effective. His rapid delivery and attention to detail made our analytics process more efficient.',
+      'Ayaz Ali’s data dashboards were visually gorgeous and highly effective. His rapid delivery and attention to detail made our analytics process more efficient.',
     image: 'https://ui-avatars.com/api/?name=Nique+T&size=80',
     rating: 5,
     country: 'United States',
@@ -175,7 +171,7 @@ const testimonialsData: Testimonial[] = [
     position: 'Project Lead',
     organization: 'TechTrend Innovations',
     quote:
-      'Noorullah consistently delivers beautiful Tableau dashboards. His intuitive visualizations have become integral to our reporting, and his professionalism is outstanding.',
+      'Ayaz Ali consistently delivers beautiful Tableau dashboards. His intuitive visualizations have become integral to our reporting, and his professionalism is outstanding.',
     image: 'https://ui-avatars.com/api/?name=Nique+T&size=80',
     rating: 5,
     country: 'United States',
@@ -186,7 +182,7 @@ const testimonialsData: Testimonial[] = [
     position: 'Project Lead',
     organization: 'TechTrend Innovations',
     quote:
-      'Noorullah is a hidden gem in data visualization. His dashboards are both beautiful and functional, delivered with exceptional speed. I’ll definitely work with him again.',
+      'Ayaz Ali is a hidden gem in data visualization. His dashboards are both beautiful and functional, delivered with exceptional speed. I’ll definitely work with him again.',
     image: 'https://ui-avatars.com/api/?name=Nique+T&size=80',
     rating: 5,
     country: 'United States',
@@ -197,7 +193,7 @@ const testimonialsData: Testimonial[] = [
     position: 'Data Engineer',
     organization: 'SmartData Solutions',
     quote:
-      'Noorullah’s Tableau dashboard provided clear, actionable insights into our data. His professionalism and rapid delivery made the project a resounding success.',
+      'Ayaz Ali’s Tableau dashboard provided clear, actionable insights into our data. His professionalism and rapid delivery made the project a resounding success.',
     image: 'https://ui-avatars.com/api/?name=Ahmed+S&size=80',
     rating: 5,
     country: 'Pakistan',
@@ -208,7 +204,7 @@ const testimonialsData: Testimonial[] = [
     position: 'Research Director',
     organization: 'MediStat Labs',
     quote:
-      'Noorullah’s medical statistical analysis was pivotal for our clinical study. His ability to uncover critical patterns in complex datasets advanced our research significantly.',
+      'Ayaz Ali’s medical statistical analysis was pivotal for our clinical study. His ability to uncover critical patterns in complex datasets advanced our research significantly.',
     image: 'https://ui-avatars.com/api/?name=Sarah+Bennett&size=80',
     rating: 5,
     country: 'Canada',
@@ -219,7 +215,7 @@ const testimonialsData: Testimonial[] = [
     position: 'AI Consultant',
     organization: 'FutureProof Tech',
     quote:
-      'Noorullah developed a custom AI solution that automated our data processing pipeline. His technical expertise and timely delivery saved us significant resources.',
+      'Ayaz Ali developed a custom AI solution that automated our data processing pipeline. His technical expertise and timely delivery saved us significant resources.',
     image: 'https://ui-avatars.com/api/?name=Omar+Hassan&size=80',
     rating: 5,
     country: 'United Arab Emirates',

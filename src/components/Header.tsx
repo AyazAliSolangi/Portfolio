@@ -28,7 +28,6 @@ const navLinks = [
   { path: '/about', label: 'About', icon: 'User' },
   { path: '/projects', label: 'Projects', icon: 'Briefcase' },
   { path: '/skills', label: 'Skills', icon: 'Brain' },
-  { path: '/blog', label: 'Blog', icon: 'BookOpen' },
   { path: '/contact', label: 'Contact', icon: 'Mail' },
 ];
 
@@ -38,9 +37,8 @@ const legalLinks = [
 ];
 
 const socialLinks = [
-  { icon: 'Github', url: 'https://github.com/yourusername' },
-  { icon: 'Twitter', url: 'https://twitter.com/yourusername' },
-  { icon: 'Linkedin', url: 'https://linkedin.com/in/yourusername' },
+  { icon: 'Github', url: 'https://github.com/AyazAliSolangi' },
+  { icon: 'Linkedin', url: 'https://linkedin.com/in/ayaz-ali-36963819b' },
 ];
 
 // Dynamically retrieve Lucide icon component by name

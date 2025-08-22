@@ -1,6 +1,6 @@
 import React, { useState, useRef } from 'react';
 import { motion } from 'framer-motion';
-import { Mail, MapPin, Linkedin, Github, Twitter } from 'lucide-react';
+import { Mail, MapPin, Linkedin, Github } from 'lucide-react';
 import emailjs from '@emailjs/browser';
 
 // Store sensitive keys in environment variables (create .env file)
@@ -115,9 +115,8 @@ const Contact: React.FC = () => {
                 <div className="flex space-x-4">
                   {[
                     // UPDATED: Changed LinkedIn and other social media links
-                    { Icon: Linkedin, url: 'https://linkedin.com/in/ayaz-ali-36963819b' },
-                    { Icon: Github, url: 'https://github.com/ayaz-ali' },
-                    { Icon: Twitter, url: 'https://twitter.com/ayaz-ali' },
+                    { Icon: Linkedin, url: 'https://www.linkedin.com/in/ayaz-ali-36963819b' },
+                    { Icon: Github, url: 'https://www.github.com/ayaz-ali' },
                   ].map(({ Icon, url }, index) => (
                     <motion.a
                       key={index}

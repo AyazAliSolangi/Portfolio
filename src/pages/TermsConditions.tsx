@@ -35,7 +35,7 @@ const TermsConditions: React.FC = () => {
               Acceptance of Terms
             </h2>
             <p className="text-gray-700 dark:text-gray-200 leading-relaxed">
-              By accessing or using this portfolio website, operated by Noorullah Junejo, you agree
+              By accessing or using this portfolio website, operated by Ayaz Ali ,, you agree
               to be bound by these Terms and Conditions. If you do not agree with any part of these
               terms, please do not use the website.
             </p>
@@ -63,7 +63,7 @@ const TermsConditions: React.FC = () => {
             </h2>
             <p className="text-gray-700 dark:text-gray-200 leading-relaxed">
               All content on this website, including text, images, code, and project descriptions,
-              is the intellectual property of Noorullah Junejo or licensed to me. You may not
+              is the intellectual property of Ayaz Ali , or licensed to me. You may not
               reproduce, distribute, or create derivative works without my explicit written consent.
             </p>
           </motion.section>
@@ -105,7 +105,7 @@ const TermsConditions: React.FC = () => {
               Limitation of Liability
             </h2>
             <p className="text-gray-700 dark:text-gray-200 leading-relaxed">
-              This website is provided “as is.” Noorullah Junejo shall not be liable for any
+              This website is provided “as is.” Ayaz Ali , shall not be liable for any
               damages, including but not limited to, loss of data, profits, or business
               opportunities, arising from your use of the site or reliance on its content.
             </p>
@@ -139,10 +139,10 @@ const TermsConditions: React.FC = () => {
             <p className="text-gray-700 dark:text-gray-200 leading-relaxed">
               For questions about these Terms and Conditions, please contact me at{' '}
               <a
-                href="mailto:noorullah.data@gmail.com"
+                href="mailto:ayazsolangi697@gmail.com"
                 className="text-purple-600 dark:text-purple-400 hover:underline"
               >
-                noorullah.data@gmail.com
+                ayazsolangi697@gmail.com
               </a>
               .
             </p>
@@ -150,17 +150,6 @@ const TermsConditions: React.FC = () => {
         </motion.div>
       </div>
 
-      {/* SEO Structured Data */}
-      <script type="application/ld+json">
-        {JSON.stringify({
-          '@context': 'https://schema.org',
-          '@type': 'WebPage',
-          name: 'Terms & Conditions - Noorullah Junejo',
-          description:
-            'Review the Terms and Conditions for using Noorullah Junejo’s AI and Data Science portfolio, including collaboration terms.',
-          url: 'https://yourdomain.com/terms-conditions',
-        })}
-      </script>
     </div>
   );
 };

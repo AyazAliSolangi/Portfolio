@@ -1,17 +1,15 @@
 import React, { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
-import { Github, Linkedin, Twitter, ExternalLink, Mail, ArrowUp } from 'lucide-react';
+import { Github, Linkedin, Mail, ArrowUp } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 // Environment variables for links (add in your .env file)
 const SOCIALS = {
-  github: import.meta.env.VITE_GITHUB_URL || 'https://github.com/nrjunejo',
-  linkedin: import.meta.env.VITE_LINKEDIN_URL || 'https://linkedin.com/in/nrjunejo',
-  twitter: import.meta.env.VITE_TWITTER_URL || 'https://x.com/nrjunejo',
-  tableau: import.meta.env.VITE_TABLEAU_URL || 'https://public.tableau.com/app/profile/nrjunejo/vizzes',
+  github: import.meta.env.VITE_GITHUB_URL || 'https://github.com/AyazAliSolangi',
+  linkedin: import.meta.env.VITE_LINKEDIN_URL || 'https://www.linkedin.com/in/ayaz-ali-36963819b/',
 };
 
-const EMAIL = import.meta.env.VITE_CONTACT_EMAIL || 'noorullah.data@gmail.com';
+const EMAIL = import.meta.env.VITE_CONTACT_EMAIL || 'ayazsolangi697@gmail.com';
 
 // Framer motion animation configs
 const fadeIn = {
@@ -26,8 +24,6 @@ const fadeIn = {
 const socialLinks = [
   { Icon: Github, href: SOCIALS.github, label: 'GitHub' },
   { Icon: Linkedin, href: SOCIALS.linkedin, label: 'LinkedIn' },
-  { Icon: Twitter, href: SOCIALS.twitter, label: 'Twitter' },
-  { Icon: ExternalLink, href: SOCIALS.tableau, label: 'Tableau' },
 ];
 
 const Footer: React.FC = () => {
@@ -72,7 +68,6 @@ const Footer: React.FC = () => {
               { label: 'About', to: '/about' },
               { label: 'Projects', to: '/projects' },
               { label: 'Skills', to: '/skills' },
-              { label: 'Blog', to: '/blog' },
               { label: 'Contact', to: '/contact' },
             ].map((link) => (
               <li key={link.to}>
