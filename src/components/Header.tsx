@@ -37,7 +37,7 @@ const legalLinks = [
 ];
 
 const socialLinks = [
-  { icon: 'Github', url: 'https://github.com/AyazAliSolangi' },
+  { icon: 'Github', url: 'https://github.com/' },
   { icon: 'Linkedin', url: 'https://linkedin.com/in/ayaz-ali-36963819b' },
 ];
 
